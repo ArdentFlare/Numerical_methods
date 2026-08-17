@@ -1,0 +1,7 @@
+{
+  "bundle": "t2_newton_raphson",
+  "source_file": "Numerical Analysis(Method).sas",
+  "source_blob_sha": "888f591aaf864be8b3ca17b7d499ccc48f6d75ba",
+  "source_commit": "c46924473823fa54f1352b0e1f9f6117f3f48102",
+  "notes": "Newton-Raphson for a 2x2 nonlinear system (f,g plus their Jacobian fx/fy/gx/gy), iterating from (a,b)=(2.5,0.5) for n=12 steps and printing each Jacobian/inverse/solution along the way. Self-contained; extracted verbatim."
+}
