@@ -1,0 +1,7 @@
+{
+  "bundle": "t1_euler",
+  "source_file": "Numerical Analysis(Method).sas",
+  "source_blob_sha": "888f591aaf864be8b3ca17b7d499ccc48f6d75ba",
+  "source_commit": "c46924473823fa54f1352b0e1f9f6117f3f48102",
+  "notes": "Euler's method module for y' = y - t^2 + 1: builds a step-table (i, ti, wi, hf, wi+1) via a driving call Euler(0,0.5,4). Fully self-contained (all constants inline); no data or path substitution needed, only the Series-plot-free block extracted verbatim."
+}
